@@ -1,5 +1,6 @@
-Welcome to the HomeBnB wiki!
+# Welcome to the HomeBnB wiki!
 
+```js
 store = {
   session: {},
   spots: {
@@ -52,3 +53,4 @@ store = {
     },
   }
 };
+```
