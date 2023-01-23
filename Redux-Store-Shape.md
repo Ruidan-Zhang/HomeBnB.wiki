@@ -1,5 +1,3 @@
-# Redux Store Shape
-
 ```js
 store = {
   session: {},
